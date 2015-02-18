@@ -5,7 +5,7 @@
 * Content Coordinator - Sean Ephraim
 * Communications Manager - Jessica Forbes
 * Program Coordinator - :no_entry: 
-* Youth Development Manager - :no_entry:
+* Youth Development Manager - Sri Ponnada
 * Registration Manager - Ian Mason (interim)
 * Membership Manager - :no_entry: 
 * Outreach Coordinator - Samantha Jacobo
